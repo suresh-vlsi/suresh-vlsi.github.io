@@ -233,98 +233,72 @@ h2 { font-size: clamp(36px, 4.4vw, 55px); line-height: 1.13; letter-spacing: -2.
 }
 .brand-mark span,.nav-contact span,.hero-index span:first-child,.project-number,
 .expertise-index,.education-date,.text-link,.project-link,.section-heading .eyebrow,
-.hero .eyebrow,.contact-inner .eyebrow { color: var(--accent); }
-.button-primary {
-  background: linear-gradient(135deg,#e3c47e,#b88d4a);
-  border-color:#d7b56d; color:#111827;
-}
-.pulse-dot,.caption-indicator {
-  background:#8fc9f4;
-  box-shadow:0 0 0 5px rgba(116,185,245,.12),0 0 18px rgba(116,185,245,.55);
-}
-.focus-card { background:linear-gradient(145deg,rgba(116,185,245,.10),rgba(17,28,43,.86) 65%); }
-.project-card { background:linear-gradient(145deg,#142033,#0e1725); }
-.project-card:hover { border-color:rgba(215,181,109,.55); }
-.education-symbol { color:rgba(215,181,109,.8); border-color:rgba(215,181,109,.3); }
+.hero .eyebrow,.contact-inner .eyebrow { color:var(--accent); }
+.button-primary { background:linear-gradient(135deg,#e3c47e,#b88d4a);border-color:#d7b56d;color:#111827; }
+.pulse-dot,.caption-indicator { background:#8fc9f4;box-shadow:0 0 0 5px rgba(116,185,245,.12),0 0 18px rgba(116,185,245,.55); }
 
-/* CINEMATIC THUNDER REALM — original generated artwork, not stock imagery */
-.hero-visual {
-  min-height: 470px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+/* THOR-INSPIRED BACKGROUNDS — personal portrait remains unchanged */
+.hero {
+  isolation: isolate;
 }
-.portrait-frame {
-  width: min(520px, 100%);
-  aspect-ratio: 1.28 / 1;
-  padding: 0;
-  border-radius: 12px;
-  overflow: hidden;
-  background: #07101d;
-  border: 1px solid rgba(143,201,244,.32);
-  box-shadow: 0 28px 90px rgba(0,0,0,.48), 0 0 38px rgba(60,147,235,.13);
+.hero::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0 -8vw 0 -8vw;
+  background:
+    linear-gradient(90deg, rgba(8,13,23,.98) 0%, rgba(8,13,23,.91) 36%, rgba(8,13,23,.42) 72%, rgba(8,13,23,.76) 100%),
+    linear-gradient(0deg, rgba(8,13,23,.86), rgba(8,13,23,.12) 42%, rgba(8,13,23,.55)),
+    url("thor-asgard-background.png") center 44% / cover no-repeat;
+  opacity: .72;
+  pointer-events: none;
 }
-.portrait-frame::before { inset: 0; border-radius: 12px; border-color: rgba(215,181,109,.22); }
-.portrait-frame img {
-  width: 100%; height: 100%; object-fit: cover; object-position: 66% center;
-  border-radius: 0; filter: saturate(.94) contrast(1.04);
+.hero-visual .portrait-frame {
+  border-radius: 50%;
+  aspect-ratio: 1;
+  width: min(340px, 75vw);
+  padding: 12px;
+  overflow: visible;
+  background: linear-gradient(145deg, rgba(215,181,109,.65), rgba(116,185,245,.14) 48%, rgba(215,181,109,.25));
 }
-.portrait-orbit { display: none; }
-.portrait-caption {
-  left: 16px; bottom: 16px; transform: none;
-  background: rgba(5,12,22,.82); border-color: rgba(143,201,244,.3);
+.hero-visual .portrait-frame::before {
+  inset: 6px;
+  border-radius: 50%;
 }
-.visual-note { z-index: 3; }
-.note-top { top: 5px; right: -18px; }
-.note-bottom { bottom: 12px; left: -20px; }
-.hero-visual::before { top: 2px; left: 4%; height: 120px; }
-.hero-visual::after { right: 1%; bottom: 0; height: 100px; }
-
-.relic-section {
+.hero-visual .portrait-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 27%;
+  border-radius: 50%;
+  filter: saturate(.85);
+}
+.hero-visual .portrait-orbit { display: block; }
+.work-section {
   position: relative;
-  overflow: hidden;
-  border-block: 1px solid rgba(143,201,244,.13);
-  background: linear-gradient(105deg, #080e19 0%, #101d30 52%, #090f1b 100%);
+  isolation: isolate;
 }
-.relic-inner {
-  min-height: 440px;
-  padding-top: 70px;
-  padding-bottom: 70px;
-  display: grid;
-  grid-template-columns: .72fr 1.28fr;
-  align-items: center;
-  gap: 48px;
+.work-section::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(8,13,23,.96), rgba(8,13,23,.88)),
+    url("mjolnir-stormbreaker-background.png") center / cover no-repeat;
+  opacity: .23;
+  pointer-events: none;
 }
-.relic-copy h2 { margin-top: 18px; font-size: clamp(34px, 4vw, 48px); }
-.relic-copy > p:not(.eyebrow) { max-width: 390px; color: var(--muted); font-size: 12px; line-height: 1.9; margin-top: 20px; }
-.relic-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
-.relic-tags span {
-  padding: 6px 9px; border: 1px solid rgba(215,181,109,.28);
-  color: #d7c18f; border-radius: 3px; font: 9px var(--mono); letter-spacing: 1px;
-}
-.relic-art {
-  position: relative; border: 1px solid rgba(143,201,244,.25);
-  border-radius: 8px; overflow: hidden; background: #07101d;
-  box-shadow: 0 25px 65px rgba(0,0,0,.38), 0 0 28px rgba(50,130,220,.08);
-}
-.relic-art img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
-.relic-caption {
-  position: absolute; left: 14px; bottom: 13px; padding: 7px 10px;
-  color: #e8d5a7; background: rgba(5,10,18,.78); border: 1px solid rgba(215,181,109,.24);
-  border-radius: 3px; font: 9px var(--mono); letter-spacing: 1.2px;
-}
-@media (max-width: 900px) {
-  .hero-visual { min-height: 380px; }
-  .portrait-frame { width: min(460px, 100%); }
-  .relic-inner { grid-template-columns: 1fr; gap: 28px; }
-  .relic-copy > p:not(.eyebrow) { max-width: 620px; }
+.project-card {
+  backdrop-filter: blur(5px);
 }
 @media (max-width: 680px) {
-  .hero-visual { min-height: 300px; }
-  .portrait-frame { width: 100%; aspect-ratio: 1.22 / 1; }
-  .note-top { right: -3px; top: -12px; }
-  .note-bottom { left: -3px; bottom: -12px; }
-  .relic-inner { padding-top: 65px; padding-bottom: 65px; }
-  .relic-copy h2 { font-size: 39px; }
-  .relic-caption { font-size: 7px; }
+  .hero::before {
+    inset: 0 -19px;
+    background-position: 56% center;
+    opacity: .55;
+  }
+  .hero-visual .portrait-frame {
+    width: 245px;
+  }
 }
