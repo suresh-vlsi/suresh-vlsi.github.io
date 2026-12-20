@@ -9,9 +9,9 @@
   --text: #eef3fb;
   --muted: #9ba9bc;
   --dim: #68788e;
-  --accent: #a8f07a;
-  --accent-2: #7ed9cf;
-  --blue: #8eb6ff;
+  --accent: #d7b56d;
+  --accent-2: #8fc9f4;
+  --blue: #74b9f5;
   --mono: 'DM Mono', monospace;
   --sans: 'Manrope', sans-serif;
   --wrap: 1160px;
@@ -223,3 +223,71 @@ h2 { font-size: clamp(36px, 4.4vw, 55px); line-height: 1.13; letter-spacing: -2.
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+
+/* THOR / ASGARD THEME — cinematic storm blue, Asgard gold and subtle lightning */
+:root {
+  --bg:#080d17; --bg-soft:#0d1522; --panel:#111c2b; --panel-2:#172438;
+  --line:rgba(167,196,229,.16); --text:#f2f5fb; --muted:#a5b2c4; --dim:#74849a;
+  --accent:#d7b56d; --accent-2:#8fc9f4; --blue:#74b9f5;
+}
+body {
+  background: radial-gradient(ellipse at 82% 9%,rgba(62,120,178,.13),transparent 30%),
+              radial-gradient(ellipse at 7% 52%,rgba(93,105,132,.08),transparent 27%),var(--bg);
+}
+.ambient-one{background:radial-gradient(circle,rgba(79,148,210,.17),transparent 68%)}
+.ambient-two{background:radial-gradient(circle,rgba(196,155,83,.10),transparent 68%)}
+.brand-mark span,.nav-contact span,.hero-index span:first-child,.project-number,
+.expertise-index,.education-date,.text-link,.project-link,.section-heading .eyebrow,
+.hero .eyebrow,.contact-inner .eyebrow{color:var(--accent)}
+.button-primary{
+  background:linear-gradient(135deg,#e3c47e,#b88d4a);border-color:#d7b56d;color:#111827;
+  box-shadow:0 7px 24px rgba(190,148,75,.15)
+}
+.button-primary:hover{background:linear-gradient(135deg,#f0d79b,#c99e5b)}
+.pulse-dot,.caption-indicator{background:#8fc9f4;box-shadow:0 0 0 5px rgba(116,185,245,.12),0 0 18px rgba(116,185,245,.55)}
+.meta-line{background:var(--accent)}
+.portrait-frame{
+  background:linear-gradient(145deg,rgba(215,181,109,.65),rgba(116,185,245,.14) 48%,rgba(215,181,109,.25));
+  box-shadow:0 35px 100px rgba(0,0,0,.48),0 0 42px rgba(116,185,245,.08)
+}
+.portrait-orbit{border-color:rgba(116,185,245,.22)}
+.orbit-b{border-color:rgba(215,181,109,.18)}
+.note-symbol{color:var(--accent-2)}
+.visual-note{background:rgba(14,25,42,.94);border-color:rgba(143,201,244,.2)}
+.portrait-caption{border-color:rgba(215,181,109,.25)}
+.focus-card{background:linear-gradient(145deg,rgba(116,185,245,.10),rgba(17,28,43,.86) 65%);border-color:rgba(143,201,244,.2)}
+.work-section,.education-section{background:linear-gradient(180deg,rgba(12,19,31,.96),rgba(9,15,26,.98))}
+.project-card{background:linear-gradient(145deg,#142033,#0e1725)}
+.project-card:hover{border-color:rgba(215,181,109,.55);box-shadow:0 22px 55px rgba(0,0,0,.28),0 0 24px rgba(116,185,245,.06)}
+.art-apex{background:radial-gradient(circle at 50% 45%,#24445c,#101a2b 70%)}
+.art-fifo{background:radial-gradient(circle at 50% 30%,#293e60,#111a2a 72%)}
+.art-vibra{background:radial-gradient(circle at center,#1d3d55,#101b2a 72%)}
+.art-hls{background:radial-gradient(circle at 50% 40%,#34415b,#111a29 72%)}
+.art-atpg{background:radial-gradient(circle at center,#3a3b4b,#111a29 72%)}
+.art-rtl{background:radial-gradient(circle at center,#263d55,#111a29 72%)}
+.chip-grid{background-image:linear-gradient(rgba(143,201,244,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(143,201,244,.12) 1px,transparent 1px)}
+.circuit-one{border-color:rgba(215,181,109,.58)} .circuit-two{border-color:rgba(143,201,244,.58)}
+.fifo-blocks i{border-color:rgba(143,201,244,.58);background:rgba(143,201,244,.12)}
+.fifo-blocks i:nth-child(2n){background:rgba(215,181,109,.13);border-color:rgba(215,181,109,.62)}
+.waveform{background:repeating-linear-gradient(90deg,transparent 0 8px,rgba(143,201,244,.9) 8px 10px,transparent 10px 14px)}
+.hls-flow span{color:#e6c77f;border-color:rgba(215,181,109,.45);background:rgba(215,181,109,.06)}
+.hls-flow i{color:var(--accent-2)}
+.logic-nodes{background:linear-gradient(30deg,transparent 49%,rgba(143,201,244,.6) 50%,transparent 51%),linear-gradient(-30deg,transparent 49%,rgba(143,201,244,.6) 50%,transparent 51%)}
+.logic-nodes i{border-color:var(--accent);background:#28384a}
+.rtl-symbol{color:var(--accent-2)}
+.expertise-card:hover{background:rgba(116,185,245,.045)}
+.education-symbol{color:rgba(215,181,109,.8);border-color:rgba(215,181,109,.3)}
+.contact-section{
+  background:radial-gradient(ellipse at 76% 48%,rgba(69,132,190,.17),transparent 48%),
+             radial-gradient(ellipse at 15% 80%,rgba(190,148,75,.08),transparent 35%),#0b111d
+}
+.hero-visual::before,.hero-visual::after{
+  content:"";position:absolute;z-index:0;width:2px;height:180px;opacity:.28;
+  background:linear-gradient(180deg,transparent,#8fc9f4,transparent);
+  filter:drop-shadow(0 0 7px rgba(116,185,245,.7));transform:rotate(31deg);pointer-events:none
+}
+.hero-visual::before{top:34px;left:13%}
+.hero-visual::after{right:9%;bottom:20px;height:130px;transform:rotate(-28deg)}
+.portrait-frame,.visual-note{z-index:1}
+@media(prefers-reduced-motion:reduce){.hero-visual::before,.hero-visual::after{opacity:.16}}
